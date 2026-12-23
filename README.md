@@ -19,7 +19,3 @@ Reach out: <arnav.kamineni@berkeley.edu>
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## Now Playing
-
-[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31ig6zqcshhgvre4ukvexrcii4oy&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color_cover=true)](https://open.spotify.com/user/31ig6zqcshhgvre4ukvexrcii4oy)
