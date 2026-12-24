@@ -6,13 +6,7 @@ EECS at UC Berkeley. I work on robot learning and the systems that robots run on
 
 ## Now
 
-- **Research at UC Berkeley:** how world action models respond when something changes mid-task, such as a push, a slip, or a sudden change in weight.
-- **Open source:** contributing to robotics middleware and simulation tools.
-
-## Open Source
-
-- **[RAIO](https://github.com/raio-robotics/raio)**, deterministic robotics middleware in Rust and Python. Keeps output from parallel nodes from mixing: [#31](https://github.com/raio-robotics/raio/pull/31), in review.
-- **[mjlab](https://github.com/mujocolab/mjlab)**, GPU-accelerated robot learning on MuJoCo Warp. Corrects the timing of simulated pushes, which could run one control step too long: [#1419](https://github.com/mujocolab/mjlab/pull/1419), in review.
+Research at UC Berkeley on how world action models respond when something changes mid-task, such as a push, a slip, or a sudden change in weight.
 
 ## Projects
 
