@@ -10,14 +10,9 @@ Research at UC Berkeley on how world action models respond when something change
 
 ## Projects
 
-- **[Non-B DNA detection](https://github.com/arnavkamineni/ARM):** finds unusual DNA structures in Oxford Nanopore signal with unsupervised anomaly detection. Research with Dr. Derek Aguiar at UConn. Python, scikit-learn.
+- **Non-B DNA detection:** finds unusual DNA structures in Oxford Nanopore signal with unsupervised anomaly detection. Research with Dr. Derek Aguiar at UConn. Python, scikit-learn.
 - **[Gomoku AI](https://github.com/arnavkamineni/go):** five-in-a-row against a minimax opponent with alpha-beta pruning. Java.
 - **[Physics simulator](https://github.com/arnavkamineni/AP-Physics-C-Final):** interactive three-body gravity with RK4 integration and live energy tracking, plus projectile motion with drag. Java.
-
-## Experience
-
-- **Machine Learning Engineer, Noetic (YC Spring 2026):** memory and retrieval for Fable, a multi-agent LLM simulation.
-- **Independent Researcher, University of Connecticut:** anomaly detection on nanopore sequencing data.
 
 ## Tools
 
